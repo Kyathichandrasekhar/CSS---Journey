@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Day 5 - CSS Box Model</title>
+
+    <style>
+
+        body {
+            background-color: #f0f9ff;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        .box {
+            width: 300px;
+            height: 150px;
+
+            border: 3px solid black;
+
+            padding: 20px;
+
+            margin: 40px;
+
+            background-color: #bfdbfe;
+
+            color: #1e3a8a;
+        }
+
+        #note {
+            color: green;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Day 5 - CSS Box Model</h1>
+
+    <div class="box">
+
+        <p>
+            This box demonstrates the CSS Box Model.
+        </p>
+
+        <p id="note">
+            Content + Padding + Border + Margin
+        </p>
+
+    </div>
+
+</body>
+</html>
