@@ -1,0 +1,24 @@
+#box1
+{
+    height: 50px; 
+    width: 60px;
+    background-color: aquamarine;
+}
+#box2
+{
+    height: 100%; 
+    width: 100%;
+    background-color: rgb(136, 58, 247);
+}
+#box3
+{
+    height: 100vh;
+    width:auto;
+    background-color: rgb(17, 255, 0);
+}
+#box4
+{
+    height: 100vh;
+    width:50vw;
+    background-color: yellow;
+}
